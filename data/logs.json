@@ -1,0 +1,17 @@
+[
+  {
+    "user": "developer1",
+    "action": "s3:GetObject",
+    "timestamp": "2026-01-05T10:10:00Z"
+  },
+  {
+    "user": "developer1",
+    "action": "ec2:DescribeInstances",
+    "timestamp": "2026-01-05T10:15:00Z"
+  },
+  {
+    "user": "developer1",
+    "action": "s3:GetObject",
+    "timestamp": "2026-01-05T10:20:00Z"
+  }
+]
